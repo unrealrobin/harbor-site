@@ -172,7 +172,7 @@ This section reflects a commitment central to the Service: **the audience Studio
 
 **11.2 No SLA.** **No service level agreement applies.** Paracosm will use commercially reasonable efforts to keep the Service available but makes no uptime commitment. Paracosm will give reasonable advance notice of planned maintenance where practicable.
 
-**11.3 Support.** Support is provided on a commercially reasonable efforts basis by email at support@harborlauncher.com. No response time is guaranteed.
+**11.3 Support.** Support is provided on a commercially reasonable efforts basis by email at robin@paracosm.gg. No response time is guaranteed.
 
 **11.4 Launcher failure.** The Launcher is **intended** to allow a Game to start even if the Harbor service is unavailable. **Paracosm does not warrant this behaviour in any particular build or configuration.** Studio is solely responsible for testing Launcher behaviour, including offline and service-failure conditions, in its own builds before release.
 
@@ -202,7 +202,7 @@ Studio acknowledges the following, which is material to how this obligation oper
 >
 > Where Paracosm cannot identify a data subject from the data it holds, **Articles 15 to 20 of the GDPR do not apply** (Article 11), and Paracosm will respond to Studio with a written explanation rather than attempting a search. Paracosm will maintain a standard statement of this position for Studio's use.
 >
-> For **email addresses**, Paracosm will action deletion requests forwarded by Studio to privacy@harborlauncher.com within **ten (10) business days**. This does not reach copies Studio has exported under Section 4.5, which remain Studio's responsibility.
+> For **email addresses**, Paracosm will action deletion requests forwarded by Studio to robin@paracosm.gg within **ten (10) business days**. This does not reach copies Studio has exported under Section 4.5, which remain Studio's responsibility.
 
 **12.8 Personal data breach.** Paracosm will notify Studio without undue delay, and in any event within **seventy-two (72) hours**, after becoming aware of a personal data breach affecting Player Data, and will provide the information reasonably available to assist Studio's own notification obligations.
 
@@ -295,7 +295,7 @@ Neither party is liable for delay or failure caused by events beyond its reasona
 
 **18.3 No third-party beneficiaries.** These Terms do not create rights for any third party, including Players.
 
-**18.4 Notices.** Notices to Paracosm go to legal@harborlauncher.com. Notices to Studio go to the email on Studio's account. Notice is effective on delivery.
+**18.4 Notices.** Notices to Paracosm go to robin@paracosm.gg. Notices to Studio go to the email on Studio's account. Notice is effective on delivery.
 
 **18.5 Entity details.** Paracosm LLC, a California limited liability company, entity number B20250073785, at 28348 Roadside Dr Ste 204E, Agoura Hills, CA 91301.
 

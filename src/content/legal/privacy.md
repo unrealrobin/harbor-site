@@ -7,7 +7,7 @@ effectiveDate: 2026-08-08
 noindex: false
 ---
 
-Paracosm LLC, 28348 Roadside Dr Ste 204E, Agoura Hills, CA 91301 · **privacy@harborlauncher.com**
+Paracosm LLC, 28348 Roadside Dr Ste 204E, Agoura Hills, CA 91301 · **robin@paracosm.gg**
 
 ---
 
@@ -50,7 +50,7 @@ The Harbor dashboard uses only cookies needed to sign you in. On harborlauncher.
 
 ## Your rights
 
-Email **privacy@harborlauncher.com** to get a copy of your information, correct it, delete it, restrict or object to our use of it, or have it sent elsewhere. We respond within one month.
+Email **robin@paracosm.gg** to get a copy of your information, correct it, delete it, restrict or object to our use of it, or have it sent elsewhere. We respond within one month.
 
 If you are in the EEA or UK and unhappy with our handling, you can complain to your local data protection authority.
 
